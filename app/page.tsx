@@ -215,7 +215,7 @@ export default function Page() {
           <Eyebrow>Projects</Eyebrow>
           <div className="grid gap-10 md:grid-cols-2">
             {/* PHOTO SLOT — the ride-on car. Add /public/engine-sim.jpg and swap for an <img>. */}
-          <img src="porsche.jpeg" alt="RideOnCar" className="aspect-[4/3] w-full rounded-lg object-cover" />
+          <img src="EngineSimulator.png" alt="RideOnCar" className="aspect-[4/3] w-full rounded-lg object-contain" />
             <div>
               <div className="mb-3 inline-block rounded-md border border-[#ff5a1f]/40 bg-[#ff5a1f]/10 px-3 py-1 font-mono text-xs uppercase tracking-widest text-[#ff5a1f]">
                 Patent Pending
