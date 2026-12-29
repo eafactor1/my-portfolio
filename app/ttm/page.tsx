@@ -26,7 +26,7 @@ export default function Page() {
         />
       </div>
 
-      <Block title="Thermal Simulations">
+      <Block title="RF Thermal Simulations">
         <div className="grid gap-8 md:grid-cols-2">
           <Bullets
             points={[
@@ -48,7 +48,7 @@ export default function Page() {
           points={[
             "Built a graphic user interface in MATLAB that uses shape recognition and machine learning to detect cracks in vias. The defected vias are then sorted in a folder.",
             "Has the ability to process folders with 200+ images at a time helping to replace a long and tedious manual inspection.",
-            "The GUI saved engineers a projected 100+ hours of quality work.",
+            "The GUI saved engineers 100+ hours of quality work.",
             "300+ lines of code that I coded without any prior knowledge of image processing."
           ]}
         />

@@ -26,7 +26,7 @@ export default function Page() {
         />
       </div>
 
-      <Block title="Vehicle simulation cave">
+      <Block title="Vehicle Simulation Cave">
         <div className="grid gap-8 md:grid-cols-2">
           <Bullets
             points={[
@@ -44,16 +44,30 @@ export default function Page() {
       <Block title="$100,000 unmanned ground vehicle">
         <div className="grid gap-8 md:grid-cols-2">
           {/* PHOTO SLOT — the UGV. Add /public/avmi-ugv.jpg and swap for an <img>. */}
-          <img src="ugv.jpeg" alt="UGV" className="aspect-[4/3] w-full rounded-lg object-cover" />
+          <img src="ugv.png" alt="UGV" className="aspect-[4/3] w-full rounded-lg object-cover" />
           <Bullets
             points={[
               "Assisted in the upgrading of a $100,000 unmanned ground vehicle.",
               "Designed and manufactured the suspension system, DC-motor mounting brackets, and the LiFePO4 battery cage.",
-              "Suspension system was fabricated due to lidar viewing angles being disrupted by off-road terrain.",
-              "LifePo4 battery cage helped reduce 30 pounds compared to previous battery enclosure.",
-              "Sourced and installed new DC brush motors due to old ones being seized cause of brush degradation."
+              "Helped fabricate LifePo4 battery pack that helped reduce 30 pounds compared to previous battery pack.",
+              "Helped 3D print outer shell of UGV"
             ]}
           />
+        </div>
+      </Block>
+
+            <Block title="Technical Advisor For UGV">
+        <div className="grid gap-8 md:grid-cols-2">
+          <Bullets
+            points={[
+              "Led the design and manufacturing of a specialized vehicle cave used to test the lab's multimillion dollar simulator.",
+              "Modified T-slot size, sourced and installed the plywood screen, machined two custom projector mount, and designed PLA support brackets.",
+              "The cave features 360 degree wrap around, minimal light entry, and specialized projector paint.",
+              "The simulation Cave helped the lab secure a $65,000 grant from MassTech.",
+            ]}
+          />
+          {/* PHOTO SLOT — the sim cave. Add /public/avmi-cave.jpg and swap for an <img>. */}
+        <img src="cave.jpeg" alt="Cave" className="aspect-[4/3] w-full rounded-lg object-contain" />
         </div>
       </Block>
 

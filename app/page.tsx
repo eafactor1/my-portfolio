@@ -16,7 +16,7 @@ const experience = [
     dates: "May 2026 – Aug 2026",
     role: "Mechanical Engineering Intern",
     points: [
-      "Developed and optimized manufacturing processes for components used in 20,000+ hp aerospace engines.",
+      "Developed and optimized manufacturing processes for engine components used in 30000+ lbf thrust aerospace engines.",
     ],
   },
   {
