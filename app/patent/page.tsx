@@ -14,7 +14,7 @@ export default function Page() {
       role="Inventor"
       loc="Patent Pending"
       dates="July 2025 – Present"
-      intro="A device that gives toy ride-on cars the engine note of a real car — synthesized live from the driver's pedal input, running on embedded hardware."
+      intro="A device that gives toy ride-on cars the engine note of a real car, created live from the driver's pedal input, running on embedded hardware."
     >
       <div className="mt-2 inline-block rounded-md border border-[#ff5a1f]/40 bg-[#ff5a1f]/10 px-3 py-1.5 font-mono text-xs uppercase tracking-widest text-[#ff5a1f]">
         Patent Pending
@@ -24,7 +24,7 @@ export default function Page() {
         <SpecStrip
           items={[
             ["Status", "Patent Pending"],
-            ["Raised", "$2,000+"],
+            ["Raised", "$1,000+"],
             ["Category", "Vehicles"],
             ["Since", "2025"],
           ]}

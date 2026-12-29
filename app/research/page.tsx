@@ -50,7 +50,7 @@ export default function Page() {
               "Assisted in the upgrading of a $100,000 unmanned ground vehicle.",
               "Designed and manufactured the suspension system, DC-motor mounting brackets, and the LiFePO4 battery cage.",
               "Helped fabricate LifePo4 battery pack that helped reduce 30 pounds compared to previous battery pack.",
-              "Helped 3D print outer shell of UGV"
+              "Helped 3D print PLA outer shell of UGV."
             ]}
           />
         </div>
@@ -60,14 +60,14 @@ export default function Page() {
         <div className="grid gap-8 md:grid-cols-2">
           <Bullets
             points={[
-              "Led the design and manufacturing of a specialized vehicle cave used to test the lab's multimillion dollar simulator.",
-              "Modified T-slot size, sourced and installed the plywood screen, machined two custom projector mount, and designed PLA support brackets.",
-              "The cave features 360 degree wrap around, minimal light entry, and specialized projector paint.",
-              "The simulation Cave helped the lab secure a $65,000 grant from MassTech.",
+              "Providing design and manufacturing help for second more advanced unmanned ground vehicle for the lab.",
+              "Helped vehicle dynamics team design a suspension layout that's optimized for off-road terrain",
+              "Helped CAM & manufacture custom 7075 aluminum brake disc.",
+              "Provided feedback and solutions regarding to systems of the UGV, such as gear ratio for electric motors."
             ]}
           />
           {/* PHOTO SLOT — the sim cave. Add /public/avmi-cave.jpg and swap for an <img>. */}
-        <img src="cave.jpeg" alt="Cave" className="aspect-[4/3] w-full rounded-lg object-contain" />
+        <img src="ugv2.png" alt="ugv" className="aspect-[4/3] w-full rounded-lg object-contain" />
         </div>
       </Block>
 

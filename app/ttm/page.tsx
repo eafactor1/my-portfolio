@@ -46,7 +46,7 @@ export default function Page() {
         <div className="grid gap-10 md:grid-cols-2">
         <Bullets
           points={[
-            "Built a graphic user interface in MATLAB that uses shape recognition and machine learning to detect cracks in vias. The defected vias are then sorted in a folder.",
+            "Built a graphic user interface in MATLAB that uses shape recognition and machine learning to detect cracks in vias. The defective vias are then sorted in a folder.",
             "Has the ability to process folders with 200+ images at a time helping to replace a long and tedious manual inspection.",
             "The GUI saved engineers 100+ hours of quality work.",
             "300+ lines of code that I coded without any prior knowledge of image processing."

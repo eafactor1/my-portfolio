@@ -32,7 +32,7 @@ export default function Page() {
           <Bullets
             points={[
               "Our lithium ion battery segments used to be unprotected with no way of safely transporting them before the storage box was created. This posed a deadly risk if any of the segments were damaged because lithium ion fires cannot be extinguished.",
-              "I came up with the idea of a protection storage box for the battery segments, thus I led the development of the enclosure with a $1000 dollar budget to protect, cool, and simultaneously charge a total of 8 highly explosive lithium ion segments that generate a combined 400 volts.",
+              "I came up with the idea of a protection storage box for the battery segments, thus I led the development of the enclosure with a $1000 budget to protect, cool, and simultaneously charge a total of 8 highly explosive lithium ion segments that generate a combined 400 volts.",
               "Designed the storage box in Solidworks. I used FEA simulations to determine material choice and material thicknesses.",
               "The PETG rails which constrain the segments were 3D printed out of PETG while the enclosure was machined polycarbonate.",
               "Bus bar charging, NDR power supply, and a PCB was implemented into the protection box to allow safe charging of segments while in the box.",
