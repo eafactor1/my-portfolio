@@ -14,7 +14,7 @@ export default function Page() {
       role="Mechanical Engineering Intern"
       loc="Syracuse, NY"
       dates="Aug 2025 – Dec 2025"
-      intro="Designed and tested RF components and PCBs for fighter jets"
+      intro="Maximized thermal performance of RF components using heat transfer calculations and thermal FEA, achieving an average reduction of 10% operating temperatures."
     >
       <div className="pt-2">
         <SpecStrip

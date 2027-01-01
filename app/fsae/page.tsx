@@ -3,7 +3,7 @@ import { CaseStudyLayout, Block, Bullets, SpecStrip, ToolTags, Gallery, PhotoSlo
 
 export const metadata = {
   title: "WPI Formula SAE — Elijah Akpan",
-  description: "Performance Lead on a 230 hp electric FSAE race car. Optimizing the powertrain and vehicle dynamics.",
+  description: "Leading 10+ team members across vehicle dynamics and propulsion for two powerful FSAE racecars.",
 };
 
 export default function Page() {
@@ -11,10 +11,10 @@ export default function Page() {
     <CaseStudyLayout
       eyebrow="Performance Lead"
       title="WPI Formula SAE"
-      role="Performance Lead"
+      role="Chief Engineer/Performance Lead"
       loc="Worcester, MA"
       dates="Aug 2024 – Present"
-      intro="Leading the development of the suspension system, vehicle dynamics, and torque vectoring of a 230 Horsepower FSAE racecar."
+      intro="Leading 10+ team members across vehicle dynamics and propulsion for two powerful FSAE racecars."
     >
       <div className="pt-2">
         <SpecStrip
@@ -63,8 +63,8 @@ export default function Page() {
             points={[
               "Given my background in vehicle engineering, I was tasked to create the optimal suspension layout for a push/pull configured high performance suspension for the new racecar my team is building.",
               "Designed the suspension layout in OptimumKinematics, using techniques such as optimization and hand calculations to get the suspension layout to meet target motion ratio, roll/pitch gradient, and heave motions.",
-              "Currently designing suspension components such as uprights, rockers, and a-arms in SolidWorks.",
-              "Upright and control arm designs are done with FEA currently being ran on them to ensure factor of safety target of 2 is met.",
+              "Designed suspension components such as uprights, rockers, and a-arms in SolidWorks.",
+              "Highly detailed FEA was ran on every component. Firstly, a free body diagram was drawn to understand where the forces occur and the constraints. Force were calculated using a custom made MATLAB script that uses data gained from IMU sensors to calculate the accurate forces and their directions of each component.",
             ]}
           />
           <a

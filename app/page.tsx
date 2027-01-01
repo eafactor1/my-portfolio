@@ -26,7 +26,7 @@ const experience = [
     dates: "Aug 2025 – Dec 2025",
     role: "Mechanical Engineering Intern",
     points: [
-      "Designed RF components and PCBs for fighter jets",
+      "Maximized thermal performance of RF components using heat transfer calculations and thermal FEA, achieving an average reduction of 10% operating temperatures.",
     ],
   },
   {
@@ -34,7 +34,7 @@ const experience = [
     href: "/research",
     loc: "Worcester, MA",
     dates: "Oct 2024 – Present",
-    role: "Autonomous Vehicle Researcher",
+    role: "Vehicle Dynamics Researcher",
     points: [
       "Design and manufacture components for an autonomous vehicle laboratory that specializes in off-road vehicles.",
     ],
@@ -46,7 +46,7 @@ const experience = [
     dates: "Feb 2025 – Present",
     role: "Teaching Assistant",
     points: [
-      "Lead two lab sections of 30+ students machining a 10-piece Stirling engine on Haas mills and lathes.",
+      "Lead two lab sections of 20+ students machining a 10-piece Stirling engine on Haas mills and lathes.",
       "Show students how to calculate RPM, Feed rate, and other critical manufacturing values to program and machine each part of the Sterling Engine.",
     ],
   },
@@ -54,8 +54,8 @@ const experience = [
 
 const skills = [
   { label: "Software", items: ["SolidWorks", "MasterCAM", "AutoCAD", "CATIA", "Siemens NX", "KiCAD", "LabVIEW", "Vericut", "VI-grade"] },
-  { label: "Languages", items: ["MATLAB", "Python", "SCPI", "G-code"] },
-  { label: "Hardware", items: ["Haas CNC", "Arduino", "Raspberry Pi", "BambuLab", "Prusa", "Ultimaker"] },
+  { label: "Languages", items: ["MATLAB", "Python", "SCPI", "G-code","C/C++"] },
+  { label: "Hardware", items: ["Haas CNC", "Arduino", "Raspberry Pi", "BambuLab", "Prusa", "Ultimaker","Fanuc Controlled CNC"] },
 ];
 
 export default function Page() {
@@ -105,7 +105,7 @@ export default function Page() {
               Elijah Akpan
             </h1>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-zinc-400">
-              <span className="text-zinc-200">Innovative mechanical engineering student at WPI with experience building high-performance systems ranging from jets engines to radical racecars.</span>
+              <span className="text-zinc-200">Innovative mechanical engineering student at WPI with experience building high-performance systems ranging from jet engines to radical racecars.</span>
             </p>
             <div className="mt-8 flex flex-wrap gap-3 font-mono text-xs">
               <a
@@ -189,12 +189,12 @@ export default function Page() {
       {/* MOTORSPORT / FSAE FEATURE */}
       <section id="motorsport" className="border-t border-zinc-800/60 py-20">
         <div className="mx-auto max-w-5xl px-6">
-          <Eyebrow>Performance Lead</Eyebrow>
+          <Eyebrow>Chief Engineer/Performance Lead</Eyebrow>
           <div className="grid gap-10 md:grid-cols-2">
             <div>
               <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">WPI Formula SAE</h2>
               <p className="mt-4 text-zinc-400">
-                See my experience of creating an award winning 230 hp electric FSAE race car.
+                Lead vehicle dynamics & propulsion systems for both an award winning 230 hp electric FSAE race car and a newly made 60 HP combustion FSAE racecar.
               </p>
               <Link
                 href="/fsae"

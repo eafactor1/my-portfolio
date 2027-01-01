@@ -11,7 +11,7 @@ export default function Page() {
     <CaseStudyLayout
       eyebrow="Research"
       title="Autonomous Vehicle Mobility Institute"
-      role="Autonomous Vehicle Researcher"
+      role="Vehicle Dynamics Researcher"
       loc="Worcester, MA"
       dates="Oct 2024 – Present"
       intro="Design and manufacture components for an autonomous vehicle laboratory that specializes in off-road vehicles."
@@ -49,8 +49,7 @@ export default function Page() {
             points={[
               "Assisted in the upgrading of a $100,000 unmanned ground vehicle.",
               "Designed and manufactured the suspension system, DC-motor mounting brackets, and the LiFePO4 battery cage.",
-              "Helped fabricate LifePo4 battery pack that helped reduce 30 pounds compared to previous battery pack.",
-              "Helped 3D print PLA outer shell of UGV."
+              "Fabricated LifePo4 battery pack that reduced 30 pounds compared to previous battery pack.",
             ]}
           />
         </div>
@@ -62,7 +61,7 @@ export default function Page() {
             points={[
               "Providing design and manufacturing help for second more advanced unmanned ground vehicle for the lab.",
               "Helped vehicle dynamics team design a suspension layout that's optimized for off-road terrain",
-              "Helped CAM & manufacture custom 7075 aluminum brake disc.",
+              "Designed and manufactured custom 7075 aluminum brake disc.",
               "Provided feedback and solutions regarding to systems of the UGV, such as gear ratio for electric motors."
             ]}
           />

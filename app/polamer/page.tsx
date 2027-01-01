@@ -54,7 +54,7 @@ export default function Page() {
           <Bullets
             points={[
             "Programmed complex CAM toolpaths using MasterCAM for engine components in both turning and milling.",
-            "Operated 5 Axis machines to create standard operating proceduce for specific parts.",
+            "Operated 5 Axis machines to create standard operating procedure for specific parts.",
             "Helped write g-code probing macro program to automate probing to improve precision, repeatability, and runtime.",
             "Created engineering drawings for machine operations using GD&T to specify target values for operators."
             ]}
