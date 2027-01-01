@@ -27,7 +27,7 @@ export default function Page() {
         />
       </div>
 
-      <Block title="Segment Protection Box">
+      <Block title=" Battery Segment Protection Box">
         <div className="grid gap-8 md:grid-cols-2">
           <Bullets
             points={[
