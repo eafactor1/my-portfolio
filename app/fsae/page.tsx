@@ -86,15 +86,33 @@ export default function Page() {
         </div>
       </Block>
 
-      <Block title="Torque Vectoring Controller and Vi-grade Simulation">
+      <Block title="Yamaha WR450F Digital Twin">
         <div className="grid gap-8 md:grid-cols-2">
           <Bullets
             points={[
-              "Pending",
+              "For our new combustion car named IC26, we are utilizing a 2021 Yamaha WR450F engine. We choose this engine because some of our previous IC competition cars utilized a WR450F, so we have real dyno data on the engine as well as past reports on it. Currently, we are building a digital twin of the engine package to simulate tunes for maximum power under the rule set.",
+              "Building digital twin of engine using GT-Suite/GT-Power, using manufacturer's engine data, past dynamometer data, and fundamental thermodynamics calculations to digitally replicate the WR450F.",
+              "Simulated the model at various different ignition angles to get closer to Maximum Brake Torque",
+              "Simulated the model at various different pulse widths to achieve higher bottom end torque.",
+              "Implemented Garrett MGT12 turbocharger into model using compressor maps, achieving 13.4 more horsepower even with FSAE intake restrictor requirements.",
+              "Currently learning Ansys fluent CFD to simulate intake air-flow",
             ]}
           />
-          <img src="vigrade.png" alt="vigrade" className="aspect-[4.5/3] w-full rounded-lg object-full" />
-        </div>
+          <div className="flex flex-col gap-6">
+            <figure className="overflow-hidden rounded-lg border border-zinc-800 bg-white">
+              <img src="/digitaltwin.jpg" alt="WR450F GT" className="w-full object-cover" />
+              <figcaption className="border-t border-zinc-800 bg-zinc-950 px-4 py-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
+                WR450F Digital Twin
+              </figcaption>
+            </figure>
+            <figure className="overflow-hidden rounded-lg border border-zinc-800 bg-white">
+              <img src="/wr450f.png" alt="WR450F engine package" className="w-full object-cover" />
+              <figcaption className="border-t border-zinc-800 bg-zinc-950 px-4 py-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
+                WR450F Engine CAD
+              </figcaption>
+            </figure>
+          </div>
+          </div>
       </Block>
 
       <Block title="Tools">
